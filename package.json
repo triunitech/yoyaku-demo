@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "予約管理デモ（TRIUNITECH 自社制作のデモ。受託案件ではありません）",
+  "description": "予約管理デモ（TRIUNITECH 自社制作のデモ）",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
