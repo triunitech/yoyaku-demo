@@ -73,7 +73,7 @@ export default function YoyakuApp() {
   return (
     <div className="app">
       <div className="demo-banner" role="note">
-        これは TRIUNITECH が自社で制作したデモです（受託案件ではありません）。データはすべて架空で、お使いのブラウザ内にのみ保存されます。
+        これは TRIUNITECH が自社で制作したデモです。データはすべて架空で、お使いのブラウザ内にのみ保存されます。
       </div>
 
       <header className="app-header">
